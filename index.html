@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Отслеживание статуса</title>
+  </head>
+  <body>
+    <div class="block-wrapper">
+      <div class="block-container">
+        <div class="block-text">
+          <div class="block-title">Отслеживание статуса</div>
+          <div class="block-descr">
+            Прозрачность статуса на всех этапах позволяет отслеживать прогресс
+            прохождения тестов специалистами
+          </div>
+        </div>
+        <div class="img-container">
+          <img src="./status.svg" alt="" />
+        </div>
+      </div>
+    </div>
+  </body>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Inter, sans-serif;
+      color: #fff;
+    }
+
+    body {
+      -webkit-font-smoothing: antialiased;
+    }
+    .block-wrapper {
+      position: relative;
+      overflow: hidden;
+      width: 100%;
+      padding: 96px 0;
+      background-color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .block-container {
+      padding: 32px 48px;
+      max-width: 1360px;
+      width: 100%;
+      background-color: #f5f7fa;
+      border-radius: 24px;
+
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .block-wrapper .block-container .block-text {
+      max-width: 800px;
+    }
+
+    .block-wrapper .block-container .block-title {
+      font-size: 30px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: 120%;
+      margin-bottom: 16px;
+      color: #252b37;
+    }
+
+    .block-wrapper .block-container .block-descr {
+      font-size: 18px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 140%;
+      color: #717680;
+    }
+
+    .block-wrapper .banner-illustration {
+      width: 832px;
+      height: 614px;
+
+      position: absolute;
+      right: -53px;
+      bottom: -172px;
+    }
+    .img-container {
+      display: flex;
+      width: 652px;
+      height: 326px;
+      /* background-color: blue; */
+    }
+  </style>
+</html>
